@@ -18,13 +18,13 @@ def run(args):
     spark = SparkSession.builder.appName("ETL Process").getOrCreate()
 
     # Extract
-    input_df = extract.process(spark, args)
+    input_df = extract.process(spark, args.input_dir)
 
     # Transform
     output_df = transform.process(input_df, args.column_name)
 
     # Load
-    load.process(output_df, args)
+    load.process(output_df, args.output_dir)
 
     # Stop spark session
     spark.stop()
