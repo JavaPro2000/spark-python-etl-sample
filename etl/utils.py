@@ -34,7 +34,6 @@ def init_logging(log_dir=None, log_level="INFO"):
     if log_dir is None:
         print(f"Logging to stdout")
         logging.basicConfig(
-            encoding='utf-8',
             level=numeric_level,
             format='%(asctime)s - %(levelname)s - %(message)s',
             datefmt='%m/%d/%Y %I:%M:%S %p',
