@@ -9,4 +9,4 @@ cd "$script_dir/.." || { echo "Error: Could not change directory to $script_dir/
 
 python etl/main.py "$@"
 
-cd "$curr_dir"|| { echo "Error: Could not change directory to $curr_dir/.."; exit 1; }
+cd "$curr_dir" || { echo "Error: Could not change directory to $curr_dir/.."; exit 1; }
